@@ -1,0 +1,8 @@
+neat-python
+matplotlib
+graphviz
+gym==0.19.0
+pygame
+pyglet==1.5.27
+numpy
+box2d-py
