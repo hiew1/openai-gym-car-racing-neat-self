@@ -1,8 +1,9 @@
-neat-python
-matplotlib
-graphviz
-gym==0.19.0
-pygame
-pyglet==1.5.27
+gymnasium[box2d]==0.28.1
+opencv-python-headless>4.4, <5
+tqdm
 numpy
-box2d-py
+neat-python
+graphviz
+matplotlib
+pyyaml
+opencv-python
